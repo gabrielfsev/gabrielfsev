@@ -17,9 +17,14 @@ Fora das telas de código, provavelmente estou jogando no PC ou assistindo a alg
 
 ### Próximos aprendizados
 
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+Minha trilha de estudos para desenvolvimento back-end:
+
+- **JavaScript e TypeScript:** Node.js, npm, Express.js e NestJS.
+- **Java:** Spring Boot, Spring Data JPA, Hibernate e Maven.
+- **Banco de dados:** SQL, PostgreSQL e MySQL; noções de MongoDB.
+- **APIs e segurança:** HTTP, REST, JSON, autenticação, autorização, JWT, validação de dados, Postman e Swagger/OpenAPI.
+- **Testes e qualidade:** Jest, JUnit, testes unitários e de integração, POO, estruturas de dados, Clean Code e SOLID.
+- **Ferramentas e infraestrutura:** Git, GitHub, Linux, Docker e Docker Compose.
+- **Complementos:** HTML, CSS, React, Redis, CI/CD com GitHub Actions e fundamentos de AWS.
 
 [LinkedIn](https://www.linkedin.com/in/gabriel-ferreira-severino/)
